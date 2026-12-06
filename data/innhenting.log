@@ -2000,3 +2000,91 @@
 2026-12-05 16:03:28,679 INFO Elon: lagret 14990 kr: TV LG 75" - 75QNED82B6A
 2026-12-05 16:03:28,679 INFO Elon: 12 produktlenker, 7 gyldige priser kontrollert
 2026-12-05 16:03:28,683 INFO Komplett: hoppes over pga. dokumenterte nettverksfeil. Sett TV_TEST_KOMPLETT=1 for test.
+2026-12-06 16:02:14,068 INFO Oppstart TV-priser v5.1. Komplett: hoppes over
+2026-12-06 16:02:14,641 INFO Elkjøp: starter innhenting
+2026-12-06 16:02:14,822 WARNING Elkjøp: kategori HTTP 429: https://www.elkjop.no/tv-lyd-og-smarte-hjem/tv-og-tilbehor/tv/75-98-tommers-tv-er
+2026-12-06 16:02:14,999 WARNING Elkjøp: kategori HTTP 429: https://www.elkjop.no/search?query=75%20tommer%20tv
+2026-12-06 16:02:15,024 INFO Elkjøp: 0 unike produktkandidater
+2026-12-06 16:02:15,024 INFO Elkjøp: 0 produktlenker, 0 gyldige priser kontrollert
+2026-12-06 16:02:15,028 INFO Power: starter innhenting
+2026-12-06 16:02:24,268 INFO Power: kategori https://www.power.no/c/16642/tv-og-lyd/tv/70-115-tv/, HTTP 200, lenker i DOM 279, produktkandidater 13
+2026-12-06 16:02:33,434 INFO Power: kategori https://www.power.no/search/?q=75%20tv, HTTP 200, lenker i DOM 238, produktkandidater 24
+2026-12-06 16:02:33,462 INFO Power: 27 unike produktkandidater
+2026-12-06 16:02:37,241 INFO Power: produkt HTTP 200, pris 12998, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m83hbuxna/p-4266332/
+2026-12-06 16:02:37,262 INFO Power: lagret 12998 kr: Samsung 75" 4K Mini LED TV 2026 - TU75M83HBUXNA
+2026-12-06 16:02:40,999 INFO Power: produkt HTTP 200, pris 8990, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m73hbuxna/p-4266320/
+2026-12-06 16:02:41,017 INFO Power: lagret 8990 kr: Samsung 75" 4K Mini LED TV 2026 - TU75M73HBUXNA
+2026-12-06 16:02:44,988 INFO Power: produkt HTTP 200, pris 12690, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-neo-qled-tv-2026-tq75qn72hbuxna/p-4266288/
+2026-12-06 16:02:45,008 INFO Power: lagret 12690 kr: Samsung 75" 4K Neo QLED TV 2026 - TQ75QN72HBUXNA
+2026-12-06 16:02:48,377 INFO Power: produkt HTTP 200, pris 9690, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m72hbuxna/p-4266311/
+2026-12-06 16:02:48,396 INFO Power: lagret 9690 kr: Samsung 75" 4K Mini LED TV 2026 - TU75M72HBUXNA
+2026-12-06 16:02:52,199 INFO Power: produkt HTTP 200, pris 7790, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-led-tv-2026-tu75u7005huxna/p-4266341/
+2026-12-06 16:02:52,216 INFO Power: lagret 7790 kr: Samsung 75" 4K LED TV 2026 - TU75U7005HUXNA
+2026-12-06 16:02:56,164 INFO Power: produkt HTTP 200, pris IKKE FUNNET, URL https://www.power.no/tv-og-lyd/tv/samsung-75-the-frame-pro-4k-neo-qled-tv-2026-tq75ls03hwuxxc/p-4266276/
+2026-12-06 16:02:59,974 INFO Power: produkt HTTP 200, pris IKKE FUNNET, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-neo-qled-tv-2026-tq75qn83hbuxna/p-4266302/
+2026-12-06 16:03:03,993 INFO Power: produkt HTTP 200, pris IKKE FUNNET, URL https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-93-4k-tv-2026-75qned93b6a/p-4317059/
+2026-12-06 16:03:08,088 INFO Power: produkt HTTP 200, pris 12999, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-led-tv-2026-tu75u8075huxna/p-4266349/
+2026-12-06 16:03:08,118 INFO Power: lagret 12999 kr: Samsung 75" 4K LED TV 2026 - TU75U8075HUXNA
+2026-12-06 16:03:12,043 INFO Power: produkt HTTP 200, pris 14990, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m80hauxxc/p-4266328/
+2026-12-06 16:03:12,061 INFO Power: lagret 14990 kr: Samsung 75" 4K Mini LED TV 2026 - TU75M80HAUXXC
+2026-12-06 16:03:15,775 INFO Power: produkt HTTP 200, pris 15999, URL https://www.power.no/tv-og-lyd/tv/cepter-75-4k-qled-google-tv-cr75xm6002a-144-hz/p-4235095/
+2026-12-06 16:03:15,796 INFO Power: lagret 15999 kr: Cepter 75" 4K QLED Google TV CR75XM6002A 144 Hz
+2026-12-06 16:03:19,448 INFO Power: produkt HTTP 200, pris IKKE FUNNET, URL https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-87-4k-tv-2026-75qned87b6a/p-4318138/
+2026-12-06 16:03:22,913 INFO Power: produkt HTTP 200, pris 11999, URL https://www.power.no/tv-og-lyd/tv/lg-75-nano-uhd-8e-4k-tv-2026-75nu8e0b3la/p-4317066/
+2026-12-06 16:03:22,926 INFO Power: lagret 11999 kr: LG 75" Nano UHD 8E 4K TV 2026 - 75NU8E0B3LA
+2026-12-06 16:03:26,367 INFO Power: produkt HTTP 200, pris 14999, URL https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-82-4k-tv-2026-75qned82b6a/p-4238536/
+2026-12-06 16:03:26,384 INFO Power: lagret 14999 kr: LG 75" QNED evo MiniLED 82 4K TV 2026 - 75QNED82B6A
+2026-12-06 16:03:29,832 INFO Power: produkt HTTP 200, pris IKKE FUNNET, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-micro-rgb-tv-2026-tmr75r85hauxxc/p-4266251/
+2026-12-06 16:03:33,361 INFO Power: produkt HTTP 200, pris 17999, URL https://www.power.no/tv-og-lyd/tv/samsung-75-4k-neo-qled-tv-2026-tq75qn73hbuxna/p-4266296/
+2026-12-06 16:03:33,386 INFO Power: lagret 17999 kr: Samsung 75" 4K Neo QLED TV 2026 - TQ75QN73HBUXNA
+2026-12-06 16:03:37,067 INFO Power: produkt HTTP 200, pris 10999, URL https://www.power.no/tv-og-lyd/tv/cepter-75-4k-uhd-google-tv-cr75eu7002a/p-3131184/
+2026-12-06 16:03:37,081 INFO Power: lagret 10999 kr: Cepter 75" 4K UHD Google TV CR75EU7002A
+2026-12-06 16:03:40,724 INFO Power: produkt HTTP 200, pris 12998, URL https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-83-4k-tv-2026-75qned83b6a/p-4238532/
+2026-12-06 16:03:40,740 INFO Power: lagret 12998 kr: LG 75" QNED evo MiniLED 83 4K TV 2026 - 75QNED83B6A
+2026-12-06 16:03:44,099 INFO Power: produkt HTTP 200, pris 19998, URL https://www.power.no/tv-og-lyd/tv/lg-75-mini-rgb-87-4k-tv-2026-75mrgb87b6b/p-4238526/
+2026-12-06 16:03:44,114 INFO Power: lagret 19998 kr: LG 75" Mini RGB 87 4K TV 2026 - 75MRGB87B6B
+2026-12-06 16:03:48,213 INFO Power: produkt HTTP 200, pris 19998, URL https://www.power.no/tv-og-lyd/tv/cepter-75-4k-qled-pro-miniled-google-tv-cr75zm1500a/p-4259485/
+2026-12-06 16:03:48,230 INFO Power: lagret 19998 kr: Cepter 75" 4K QLED Pro MiniLED Google TV CR75ZM1500A
+2026-12-06 16:03:51,839 INFO Power: produkt HTTP 200, pris 9991, URL https://www.power.no/tv-og-lyd/tv/lg-75-4k-nanocell-tv-75nano8ea6a/p-4126348/
+2026-12-06 16:03:51,858 INFO Power: lagret 9991 kr: LG 75" 4K NANOCELL TV 75NANO8EA6A
+2026-12-06 16:03:55,295 INFO Power: produkt HTTP 200, pris 14999, URL https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-81-4k-tv-2026-75qned81b6a/p-4239845/
+2026-12-06 16:03:55,314 INFO Power: lagret 14999 kr: LG 75" QNED evo MiniLED 81 4K TV 2026 - 75QNED81B6A
+2026-12-06 16:03:59,056 INFO Power: produkt HTTP 200, pris 16401, URL https://www.power.no/tv-og-lyd/tv/cepter-75-4k-qled-pro-miniled-google-tv-cr75zm1000sb/p-4106922/
+2026-12-06 16:03:59,069 INFO Power: lagret 16401 kr: Cepter 75" 4K QLED Pro MiniLED Google TV CR75ZM1000SB
+2026-12-06 16:04:02,707 INFO Power: produkt HTTP 200, pris 12491, URL https://www.power.no/tv-og-lyd/tv/samsung-75-q7f5-qled-4k-smart-tv-2025/p-4020025/
+2026-12-06 16:04:02,723 INFO Power: lagret 12491 kr: Samsung 75" Q7F5 QLED 4K Smart TV (2025)
+2026-12-06 16:04:06,133 INFO Power: produkt HTTP 200, pris 14999, URL https://www.power.no/tv-og-lyd/tv/samsung-75-u8075f-uhd-4k-smart-tv-2025/p-4020044/
+2026-12-06 16:04:06,155 INFO Power: lagret 14999 kr: Samsung 75" U8075F UHD 4K Smart TV (2025)
+2026-12-06 16:04:09,806 INFO Power: produkt HTTP 200, pris 10491, URL https://www.power.no/tv-og-lyd/tv/samsung-75-q7f4-qled-4k-smart-tv-2025/p-4020024/
+2026-12-06 16:04:09,823 INFO Power: lagret 10491 kr: Samsung 75" Q7F4 QLED 4K Smart TV (2025)
+2026-12-06 16:04:13,422 INFO Power: produkt HTTP 200, pris 14991, URL https://www.power.no/tv-og-lyd/tv/hisense-75-4k-ultra-hd-qled-tv-75e7nq-pro/p-3447929/
+2026-12-06 16:04:13,439 INFO Power: lagret 14991 kr: Hisense 75" 4K Ultra HD QLED TV 75E7NQ Pro
+2026-12-06 16:04:13,439 INFO Power: 27 produktlenker, 22 gyldige priser kontrollert
+2026-12-06 16:04:13,447 INFO Elon: starter innhenting
+2026-12-06 16:04:22,197 INFO Elon: kategori https://www.elon.no/tv-lyd/tv, HTTP 200, lenker i DOM 159, produktkandidater 6
+2026-12-06 16:04:31,490 INFO Elon: kategori https://www.elon.no/kampanjer/black-week/lyd-bilde/tv, HTTP 200, lenker i DOM 185, produktkandidater 8
+2026-12-06 16:04:31,504 INFO Elon: 14 unike produktkandidater
+2026-12-06 16:04:35,947 INFO Elon: produkt HTTP 200, pris 13990, URL https://www.elon.no/samsung-75-tu75m72hbuxna-154668
+2026-12-06 16:04:35,954 INFO Elon: lagret 13990 kr: TV Samsung 75" - TU75M72HBUXNA
+2026-12-06 16:04:39,465 INFO Elon: produkt HTTP 200, pris 19990, URL https://www.elon.no/lg-75-75mrgb88b6b-153348
+2026-12-06 16:04:39,472 INFO Elon: lagret 19990 kr: TV LG 75" - 75MRGB88B6B
+2026-12-06 16:04:44,711 INFO Elon: produkt HTTP 200, pris 19990, URL https://www.elon.no/tcl-75-75c6k-149434
+2026-12-06 16:04:44,717 INFO Elon: lagret 19990 kr: TV TCL 75" - 75C6K
+2026-12-06 16:04:49,300 INFO Elon: produkt HTTP 200, pris 14990, URL https://www.elon.no/samsung-75-tu75m80hauxxc-154672
+2026-12-06 16:04:49,305 INFO Elon: lagret 14990 kr: TV Samsung 75" - TU75M80HAUXXC
+2026-12-06 16:04:53,580 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/vogels-tvm-3605-comfort-wall-mount-fixed-40-100-75kg-125792
+2026-12-06 16:04:57,683 INFO Elon: produkt HTTP 200, pris 1990, URL https://www.elon.no/samsung-vg-scfh75sgmxc-154715
+2026-12-06 16:04:57,690 INFO Elon: lagret 1990 kr: TV tilbehør Samsung VG-SCFH75SGMXC
+2026-12-06 16:05:02,087 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/samsung-75-the-frame-pro-tq75ls03hwuxxc-154695
+2026-12-06 16:05:05,523 INFO Elon: produkt HTTP 200, pris 12990, URL https://www.elon.no/lg-75-75qned7eb3a-154401
+2026-12-06 16:05:05,534 INFO Elon: lagret 12990 kr: TV LG 75" - 75QNED7EB3A
+2026-12-06 16:05:10,518 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/lg-75-75ua75006la-150002
+2026-12-06 16:05:15,168 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/tcl-75-75p8l-154334
+2026-12-06 16:05:19,575 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/samsung-75-tmr75r85hauxxc-154682
+2026-12-06 16:05:24,314 INFO Elon: produkt HTTP 200, pris 14990, URL https://www.elon.no/philips-75-75pus7001-12-154992
+2026-12-06 16:05:24,319 INFO Elon: lagret 14990 kr: TV Philips 75" - 75PUS7001/12
+2026-12-06 16:05:28,971 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/tcl-75-75c8l-154318
+2026-12-06 16:05:32,357 INFO Elon: produkt HTTP 200, pris 14990, URL https://www.elon.no/lg-75-75qned82b6a-153038
+2026-12-06 16:05:32,363 INFO Elon: lagret 14990 kr: TV LG 75" - 75QNED82B6A
+2026-12-06 16:05:32,363 INFO Elon: 14 produktlenker, 8 gyldige priser kontrollert
+2026-12-06 16:05:32,371 INFO Komplett: hoppes over pga. dokumenterte nettverksfeil. Sett TV_TEST_KOMPLETT=1 for test.
