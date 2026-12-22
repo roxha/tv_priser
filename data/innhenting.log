@@ -3410,3 +3410,74 @@
 2026-12-21 16:31:51,653 INFO Elon: produkt HTTP 200, pris 1990, URL https://www.elon.no/samsung-vg-scfh75sgmxc-alternativ-ram-75-guld-154715
 2026-12-21 16:31:51,659 INFO Elon: 16 produktlenker, 10 gyldige priser kontrollert
 2026-12-21 16:31:51,671 INFO Komplett: hoppes over pga. dokumenterte nettverksfeil. Sett TV_TEST_KOMPLETT=1 for test.
+2026-12-22 14:44:27,159 INFO Oppstart TV-priser v5.1. Komplett: hoppes over
+2026-12-22 14:44:27,620 INFO Elkjøp: starter innhenting
+2026-12-22 14:44:27,818 WARNING Elkjøp: kategori HTTP 429: https://www.elkjop.no/tv-lyd-og-smarte-hjem/tv-og-tilbehor/tv/75-98-tommers-tv-er
+2026-12-22 14:44:27,907 WARNING Elkjøp: kategori HTTP 429: https://www.elkjop.no/search?query=75%20tommer%20tv
+2026-12-22 14:44:27,916 INFO Elkjøp: 0 unike produktkandidater
+2026-12-22 14:44:27,916 INFO Elkjøp: 0 produktlenker, 0 gyldige priser kontrollert
+2026-12-22 14:44:27,920 INFO Power: starter innhenting
+2026-12-22 14:44:28,334 WARNING Power: kategori HTTP 403: https://www.power.no/c/16642/tv-og-lyd/tv/70-115-tv/
+2026-12-22 14:44:28,710 WARNING Power: kategori HTTP 403: https://www.power.no/search/?q=75%20tv
+2026-12-22 14:44:28,717 INFO Power: 29 unike produktkandidater
+2026-12-22 14:44:29,082 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/cepter-75-4k-qled-google-tv-cr75xm6002a-144-hz/p-4235095/
+2026-12-22 14:44:29,894 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-nano-uhd-8e-4k-tv-2026-75nu8e0b3la/p-4317066/
+2026-12-22 14:44:30,244 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-the-frame-pro-4k-neo-qled-tv-2026-tq75ls03hwuxxc/p-4266276/
+2026-12-22 14:44:31,088 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-led-tv-2026-tu75u8075huxna/p-4266349/
+2026-12-22 14:44:31,430 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-u8075f-uhd-4k-smart-tv-2025/p-4020044/
+2026-12-22 14:44:31,784 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-93-4k-tv-2026-75qned93b6a/p-4317059/
+2026-12-22 14:44:32,635 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-87-4k-tv-2026-75qned87b6a/p-4318138/
+2026-12-22 14:44:33,452 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-neo-qled-tv-2026-tq75qn73hbuxna/p-4266296/
+2026-12-22 14:44:33,794 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m83hbuxna/p-4266332/
+2026-12-22 14:44:34,613 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m73hbuxna/p-4266320/
+2026-12-22 14:44:34,968 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-mini-rgb-87-4k-tv-2026-75mrgb87b6b/p-4238526/
+2026-12-22 14:44:35,820 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/cepter-75-4k-uhd-google-tv-cr75eu7002a/p-3131184/
+2026-12-22 14:44:36,651 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m80hauxxc/p-4266328/
+2026-12-22 14:44:36,991 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/cepter-75-4k-qled-pro-miniled-google-tv-cr75zm1500a/p-4259485/
+2026-12-22 14:44:37,833 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-neo-qled-tv-2026-tq75qn72hbuxna/p-4266288/
+2026-12-22 14:44:38,651 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-mini-led-tv-2026-tu75m72hbuxna/p-4266311/
+2026-12-22 14:44:38,993 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-81-4k-tv-2026-75qned81b6a/p-4239845/
+2026-12-22 14:44:39,340 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-4k-nanocell-tv-75nano8ea6a/p-4126348/
+2026-12-22 14:44:40,153 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-83-4k-tv-2026-75qned83b6a/p-4238532/
+2026-12-22 14:44:40,491 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-q7f4-qled-4k-smart-tv-2025/p-4020024/
+2026-12-22 14:44:41,304 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-q7f5-qled-4k-smart-tv-2025/p-4020025/
+2026-12-22 14:44:42,149 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/hisense-75-4k-ultra-hd-qled-tv-75e7nq-pro/p-3447929/
+2026-12-22 14:44:42,511 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-neo-qled-tv-2026-tq75qn83hbuxna/p-4266302/
+2026-12-22 14:44:43,355 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-micro-rgb-tv-2026-tmr75r85hauxxc/p-4266251/
+2026-12-22 14:44:44,162 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-qned-evo-miniled-82-4k-tv-2026-75qned82b6a/p-4238536/
+2026-12-22 14:44:45,015 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/samsung-75-4k-led-tv-2026-tu75u7005huxna/p-4266341/
+2026-12-22 14:44:45,831 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/cepter-75-4k-qled-pro-miniled-google-tv-cr75zm1000sb/p-4106922/
+2026-12-22 14:44:46,682 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-4k-tv-75ua74006lb/p-4126493/
+2026-12-22 14:44:47,027 WARNING Power: produktside HTTP 403: https://www.power.no/tv-og-lyd/tv/lg-75-4k-qned-tv-75qned81a6a/p-4126358/
+2026-12-22 14:44:47,030 INFO Power: 29 produktlenker, 0 gyldige priser kontrollert
+2026-12-22 14:44:47,035 INFO Elon: starter innhenting
+2026-12-22 14:44:59,423 INFO Elon: kategori https://www.elon.no/tv-lyd/tv, HTTP 200, lenker i DOM 161, produktkandidater 6
+2026-12-22 14:45:11,289 INFO Elon: kategori https://www.elon.no/kampanjer/black-week/lyd-bilde/tv, HTTP 200, lenker i DOM 187, produktkandidater 8
+2026-12-22 14:45:11,299 INFO Elon: 16 unike produktkandidater
+2026-12-22 14:45:14,529 INFO Elon: produkt HTTP 200, pris 13990, URL https://www.elon.no/samsung-75-tu75m72hbuxna-154668
+2026-12-22 14:45:14,537 INFO Elon: lagret 13990 kr: TV Samsung 75" - TU75M72HBUXNA
+2026-12-22 14:45:19,788 INFO Elon: produkt HTTP 200, pris 9990, URL https://www.elon.no/lg-75-75qned8eb3a-154407
+2026-12-22 14:45:19,794 INFO Elon: lagret 9990 kr: TV LG 75" - 75QNED8EB3A
+2026-12-22 14:45:24,172 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/vogels-tvm-3605-comfort-wall-mount-fixed-40-100-75kg-125792
+2026-12-22 14:45:29,079 INFO Elon: produkt HTTP 200, pris 19990, URL https://www.elon.no/lg-75-75mrgb88b6b-153348
+2026-12-22 14:45:29,085 INFO Elon: lagret 19990 kr: TV LG 75" - 75MRGB88B6B
+2026-12-22 14:45:33,731 INFO Elon: produkt HTTP 200, pris 19990, URL https://www.elon.no/tcl-75-75c6k-149434
+2026-12-22 14:45:33,737 INFO Elon: lagret 19990 kr: TV TCL 75" - 75C6K
+2026-12-22 14:45:38,315 INFO Elon: produkt HTTP 200, pris 14990, URL https://www.elon.no/samsung-75-tu75m80hauxxc-154672
+2026-12-22 14:45:38,321 INFO Elon: lagret 14990 kr: TV Samsung 75" - TU75M80HAUXXC
+2026-12-22 14:45:42,937 INFO Elon: produkt HTTP 200, pris 12990, URL https://www.elon.no/lg-75-75qned7eb3a-154401
+2026-12-22 14:45:42,944 INFO Elon: lagret 12990 kr: TV LG 75" - 75QNED7EB3A
+2026-12-22 14:45:47,751 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/samsung-75-the-frame-pro-tq75ls03hwuxxc-154695
+2026-12-22 14:45:52,699 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/lg-75-75ua75006la-150002
+2026-12-22 14:45:57,233 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/tcl-75-75p8l-154334
+2026-12-22 14:46:01,770 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/samsung-75-tmr75r85hauxxc-154682
+2026-12-22 14:46:06,543 INFO Elon: produkt HTTP 200, pris 14990, URL https://www.elon.no/philips-75-75pus7001-12-154992
+2026-12-22 14:46:06,548 INFO Elon: lagret 14990 kr: TV Philips 75" - 75PUS7001/12
+2026-12-22 14:46:11,767 INFO Elon: produkt HTTP 200, pris IKKE FUNNET, URL https://www.elon.no/tcl-75-75c8l-154318
+2026-12-22 14:46:16,719 INFO Elon: produkt HTTP 200, pris 14990, URL https://www.elon.no/lg-75-75qned82b6a-153038
+2026-12-22 14:46:16,725 INFO Elon: lagret 14990 kr: TV LG 75" - 75QNED82B6A
+2026-12-22 14:46:20,999 INFO Elon: produkt HTTP 200, pris 1990, URL https://www.elon.no/samsung-vg-scfh75sgmxc-alternativ-ram-75-guld-154715
+2026-12-22 14:46:21,004 INFO Elon: lagret 1990 kr: TV tilbehør Samsung VG-SCFH75SGMXC Alternativ ram 75" - Guld
+2026-12-22 14:46:24,227 INFO Elon: produkt HTTP 200, pris 1990, URL https://www.elon.no/samsung-vg-scfh75sgmxc-alternativ-ram-75-guld-154715
+2026-12-22 14:46:24,238 INFO Elon: 16 produktlenker, 10 gyldige priser kontrollert
+2026-12-22 14:46:24,249 INFO Komplett: hoppes over pga. dokumenterte nettverksfeil. Sett TV_TEST_KOMPLETT=1 for test.
